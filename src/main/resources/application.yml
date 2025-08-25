@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/gestion_tareas
+    username: root
+    password: Contra.01
+
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        '[format_sql]': true
+
+server:
+  port: 8081
